@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản lý phân ca</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>PHÂN CÔNG CA LÀM</h1>
+
+        <div class="employee-panel">
+
+    <input
+        type="text"
+        id="employeeInput"
+        placeholder="Nhập tên nhân viên">
+
+    <button id="addEmployeeBtn">
+        Thêm nhân viên
+    </button>
+
+</div>
+        <div class="toolbar">
+
+            <div class="control">
+                <label>Tháng</label>
+                <select id="month"></select>
+            </div>
+
+            <div class="control">
+                <label>Năm</label>
+                <select id="year"></select>
+            </div>
+
+            <div class="buttons">
+
+                <button id="todayBtn">
+                    Hôm nay
+                </button>
+
+                <button id="printBtn">
+                    In
+                </button>
+
+                <button id="excelBtn">
+                    📄 Xuất Excel
+                </button>
+            </div>
+
+        </div>
+        <!--
+        <div class="legend">
+
+            <div class="legend-item blue">
+                <span>S</span>
+                06:00 - 14:30
+            </div>
+
+            <div class="legend-item orange">
+                <span>C</span>
+                14:00 - 22:30
+            </div>
+
+            <div class="legend-item red">
+                <span>OFF</span>
+                Nghỉ
+            </div>
+
+        </div>
+        -->
+        <div id="calendar"></div>
+
+    </div>
+
+    <script src="xlsx.full.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
